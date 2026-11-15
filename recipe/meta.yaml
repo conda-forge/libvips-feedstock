@@ -24,7 +24,6 @@ requirements:
     - {{ compiler('cxx') }}
     - {{ stdlib('c') }}
     - gettext                                # [(build_platform != target_platform) and osx]
-    - m2-sed                                 # [win]
     - meson
     - ninja
     - pkgconf * pkg_config_*
