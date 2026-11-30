@@ -4,20 +4,12 @@ setlocal enabledelayedexpansion
 @REM Keep in sync with `meson_config_args` in `build.sh`.
 set meson_config_args=^
     -Dauto_features=enabled ^
-    -Dcgif=enabled ^
     -Dimagequant=disabled ^
     -Dmatio=disabled ^
     -Dnifti=disabled ^
     -Dopenexr=disabled ^
     -Dpdfium=disabled ^
-    -Dquantizr=enabled ^
-    -Duhdr=enabled ^
     -Dintrospection=disabled
-
-@REM MSVC does not support `__attribute__((weak))`
-@REM Remove when libvips 8.19 is released (it builds with -Dfuzz=false by default)
-sed -i "/subdir('fuzz')/d" meson.build
-if %ERRORLEVEL% neq 0 exit /b 1
 
 meson setup build %MESON_ARGS% %meson_config_args%
 if %ERRORLEVEL% neq 0 exit /b 1

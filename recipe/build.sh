@@ -4,14 +4,11 @@ set -ex
 # Keep in sync with `meson_config_args` in `bld.bat`.
 meson_config_args=(
     -Dauto_features=enabled
-    -Dcgif=enabled
     -Dimagequant=disabled
     -Dmatio=disabled
     -Dnifti=disabled
     -Dopenexr=disabled
     -Dpdfium=disabled
-    -Dquantizr=enabled
-    -Duhdr=enabled
     -Dintrospection=disabled
 )
 
