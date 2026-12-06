@@ -63,7 +63,7 @@ openslide:
 pango:
 - '1'
 poppler:
-- '26.11'
+- '26.12'
 target_platform:
 - win-64
 zlib:
