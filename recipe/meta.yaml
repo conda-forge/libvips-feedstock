@@ -12,7 +12,7 @@ source:
   sha256: a2eb91459bd12bbe25c5a76e186efb410f56291bec4b8939a40f80228c153464
 
 build:
-  number: 0
+  number: 1
   run_exports:
     # Seems rather stable between minor versions. Only pin the major version
     # https://abi-laboratory.pro/index.php?view=timeline&l=vips
