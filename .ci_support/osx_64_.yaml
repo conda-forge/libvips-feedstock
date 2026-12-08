@@ -29,7 +29,7 @@ fontconfig:
 freetype:
 - '2'
 gettext:
-- '0.25'
+- '1'
 glib:
 - '2'
 lcms2:
@@ -69,7 +69,7 @@ openslide:
 pango:
 - '1'
 poppler:
-- '26.11'
+- '26.12'
 target_platform:
 - osx-64
 zip_keys:
