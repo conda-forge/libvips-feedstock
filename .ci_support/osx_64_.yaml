@@ -29,7 +29,7 @@ fontconfig:
 freetype:
 - '2'
 gettext:
-- '0.25'
+- '1'
 glib:
 - '2'
 lcms2:
