@@ -7,7 +7,7 @@ c_stdlib:
 cairo:
 - '1'
 cfitsio:
-- 4.7.0
+- 4.8.0
 channel_sources:
 - conda-forge
 channel_targets:
@@ -63,7 +63,7 @@ openslide:
 pango:
 - '1'
 poppler:
-- '26.11'
+- '26.12'
 target_platform:
 - win-64
 zlib:
